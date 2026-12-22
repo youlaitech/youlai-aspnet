@@ -507,7 +507,7 @@ internal sealed class FormDefinitionService : IFormDefinitionService
             Type = MenuType.Menu.GetCode(),
             RouteName = routeName,
             RoutePath = form.FormKey,
-            Component = "extensions/dynamic-form/render",
+            Component = "form/render",
             Visible = 1,
             Sort = 1,
             // 多个表单菜单共用 render 组件，不开页面缓存避免切换表单时回显错乱
