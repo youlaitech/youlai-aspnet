@@ -153,7 +153,7 @@ youlai-aspnet/
 | 📖 Full docs site | [www.youlai.tech](https://www.youlai.tech/) |
 | 🖥️ PC live preview | [admin.youlai.tech](https://admin.youlai.tech) |
 | 📱 Mobile live preview | [app.youlai.tech](https://app.youlai.tech) |
-| 🔗 API docs | [api.youlai.tech](https://api.youlai.tech/doc.html) |
+| 🔗 API docs | [www.youlai.tech](https://www.youlai.tech/doc.html) |
 | 🔗 Local API docs | [localhost:8000/swagger](http://localhost:8000/swagger) |
 
 ## Contributing
